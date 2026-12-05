@@ -1,9 +1,9 @@
--- Query 1: City Locations
--- Purpose: Extract City locations for spatial distribution analysis
+-- Query 1: Park Locations
+-- Purpose: Extract park locations for spatial distribution analysis
 
 -- Requirements:
 -- - Use places_a for point features
--- - Filter POIs where fclass = 'city'
+-- - Filter POIs where fclass = 'park'
 -- - Return raw point geometries
 -- - (Optional) Clip to a specific region if needed
 
@@ -13,6 +13,6 @@
 SELECT
     geom
 FROM
-    places
+    pois
 WHERE
-    fclass = 'city';
+    fclass = 'park';
